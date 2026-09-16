@@ -91,10 +91,10 @@ const ExperiencePage: React.FC = () => {
 
                 <div className="space-y-6">
                   {[
-                    { title: 'President', year: '2024-2027' },
-                    { title: 'VP & PQ Founder', year: '2023-2024' },
-                    { title: 'Treasurer', year: '2022-2023' },
-                    { title: 'Freshman Rep', year: '2021-2022' }
+                    { title: 'President', year: 'May 2026 - May 2027' },
+                    { title: 'VP & PQ Founder', year: 'Jun 2025 - Apr 2026' },
+                    { title: 'Treasurer', year: 'Jan 2024 - May 2025' },
+                    { title: 'Freshman Rep', year: 'Oct 2023 - Dec 2023' }
                   ].map((role, idx) => (
                     <div key={idx} className="relative">
                       <span className="absolute left-0 top-1 w-3 h-3 -translate-x-1/2 rounded-full bg-sky-500 ring-4 ring-white" />

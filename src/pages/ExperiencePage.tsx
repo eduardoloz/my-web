@@ -39,7 +39,7 @@ const ExperiencePage: React.FC = () => {
                   <div className={`lg:w-1/2 ${isLeft ? 'lg:pr-12' : 'lg:ml-auto lg:pl-12'}`}>
                     <button
                       onClick={() => navigate(`/experience/${exp.id}`)}
-                      className="w-full text-left bg-white border border-gray-200 rounded-lg shadow-md p-5 cursor-pointer transition-all duration-300 hover:scale-[1.02] hover:shadow-xl hover:border-sky-300 hover:bg-sky-50"
+                      className="w-full text-left bg-white border border-gray-200 rounded-lg p-5 cursor-pointer transition-all duration-300 hover:scale-[1.02] hover:border-sky-300 hover:bg-sky-50"
                     >
                       <p className="text-sm font-semibold text-sky-600 mb-1">
                         {formatRange(exp.start, exp.end)}
@@ -70,6 +70,43 @@ const ExperiencePage: React.FC = () => {
                 </div>
               );
             })}
+          </div>
+        </div>
+
+        {/* University Experiences Section */}
+        <div className="mt-16">
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-8">
+            University Experiences
+          </h2>
+
+          <div className="bg-white border border-gray-200 rounded-lg p-6">
+            <div className="mb-6">
+              <p className="text-sm font-semibold text-sky-600 mb-1">2023 - 2027</p>
+              <h3 className="text-xl lg:text-2xl font-bold">Stony Brook Computing Society</h3>
+              <p className="text-md lg:text-lg text-gray-700 mb-4">Leadership</p>
+
+              {/* Nested Timeline for SBCS Roles */}
+              <div className="relative mt-6 ml-4 pl-6">
+                <div className="absolute top-0 bottom-0 left-2 w-0.5 bg-sky-200" />
+
+                <div className="space-y-6">
+                  {[
+                    { title: 'President', year: '2024-2027' },
+                    { title: 'VP & PQ Founder', year: '2023-2024' },
+                    { title: 'Treasurer', year: '2022-2023' },
+                    { title: 'Freshman Rep', year: '2021-2022' }
+                  ].map((role, idx) => (
+                    <div key={idx} className="relative">
+                      <span className="absolute left-0 top-1 w-3 h-3 -translate-x-1/2 rounded-full bg-sky-500 ring-4 ring-white" />
+                      <div className="pl-6">
+                        <p className="text-xs font-semibold text-sky-600">{role.year}</p>
+                        <p className="text-md lg:text-lg font-semibold text-gray-800">{role.title}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
